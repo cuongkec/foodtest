@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mì Cay Seoul - Chuẩn Vị Hàn</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0;font-family:'Roboto',sans-serif;background:#fff;color:#333;}
+    header {display:flex;justify-content:space-between;align-items:center;background:#b71c1c;color:#fff;padding:20px;}
+    .logo {font-family:'Bebas Neue',cursive;font-size:2em;}
+    nav a {margin-left:20px;color:#fff;text-decoration:none;font-weight:bold;}
+    .hero {text-align:center;padding:60px 20px;background:linear-gradient(to right,#ff7043,#ffccbc);color:#fff;}
+    .hero h1 {font-size:2em;margin-bottom:10px;}
+    .cta-buttons a {display:inline-block;margin:10px;padding:12px 20px;background:#fff;color:#d84315;border-radius:30px;text-decoration:none;font-weight:bold;transition:background 0.3s;}
+    .cta-buttons a:hover {background:#ffe0b2;}
+    .menu {padding:40px 20px;background:#fff8f0;text-align:center;}
+    .menu-items {display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+    .item {width:250px;background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);padding:15px;}
+    .item img {width:100%;border-radius:10px;}
+    .promo {background:#ffe0e0;padding:40px 20px;text-align:center;}
+    .promo ul {list-style:none;padding:0;}
+    .promo li {margin:10px 0;font-size:1.1em;}
+    .order-section {background:#fff8f0;padding:40px 20px;text-align:center;}
+    .order-section form {max-width:400px;margin:auto;display:flex;flex-direction:column;gap:15px;}
+    .order-section label {font-weight:bold;text-align:left;}
+    .order-section input,.order-section select,.order-section textarea {padding:10px;border-radius:5px;border:1px solid #ccc;font-size:1em;}
+    .order-section button {padding:12px;background:#d84315;color:#fff;border:none;border-radius:5px;font-weight:bold;cursor:pointer;}
+    .order-section button:hover {background:#bf360c;}
+    #orderStatus {margin-top:20px;font-weight:bold;color:green;}
+    .reviews {background:#fff8f0;padding:40px 20px;text-align:center;}
+    .review {margin-bottom:20px;font-style:italic;}
+    .reviews form {max-width:400px;margin:auto;display:flex;flex-direction:column;gap:10px;}
+    .reviews textarea,.reviews select {padding:10px;border-radius:5px;border:1px solid #ccc;}
+    .reviews button {padding:10px;background:#d84315;color:#fff;border:none;border-radius:5px;cursor:pointer;}
+    .map {background:#fce4ec;padding:40px 20px;text-align:center;}
+    .map-container {margin-top:20px;max-width:600px;margin-left:auto;margin-right:auto;}
+    footer {text-align:center;padding:30px 20px;background:#eeeeee;}
+    .social-icons a {margin:0 10px;display:inline-block;}
+    .social-icons img {width:32px;height:32px;transition:transform 0.3s;}
+    .social-icons img:hover {transform:scale(1.2);}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🍜 Mì Cay Seoul</div>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#promo">Ưu đãi</a>
+    <a href="#order">Đặt món</a>
+    <a href="#reviews">Đánh giá</a>
+    <a href="#contact">Liên hệ</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Thử thách vị giác với Mì Cay Hàn Quốc chuẩn vị!</h1>
+  <p>Đặt món ngay trên Shopee, GrabFood hoặc chat Messenger để giao tận nơi!</p>
+  <div class="cta-buttons">
+    <a href="https://shopee.vn" target="_blank">🛒 Shopee</a>
+    <a href="https://www.grab.com/vn/food/" target="_blank">🍴 GrabFood</a>
+    <a href="#fb-messenger">💬 Chat Messenger</a>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <h2>Menu nổi bật</h2>
+  <div class="menu-items">
+    <div class="item">
+      <img src="https://cf.shopee.vn/file/7802172663" alt="Mì cay Samyang">
+      <h3>Mì cay Samyang</h3>
+      <p>Cay cấp độ 7, thơm ngon, chuẩn vị Hàn</p>
+    </div>
+    <div class="item">
+      <img src="https://cf.shopee.vn/file/5493193987" alt="Mì cay phô mai">
+      <h3>Mì cay phô mai</h3>
+      <p>Vị cay nhẹ, béo ngậy, phù hợp mọi lứa tuổi</p>
+    </div>
+  </div>
+</section>
+
+<section id="promo" class="promo">
+  <h2>Ưu đãi đặc biệt</h2>
+  <ul>
+    <li>🎁 Combo 3 gói chỉ 69K</li>
+    <li>🚚 Giao hàng nội thành trong 2 giờ</li>
+    <li>🔥 Tặng kèm topping khi đặt qua Messenger</li>
+  </ul>
+</section>
+
+<section class="order-section" id="order">
+  <h2>Đặt món ngay</h2>
+  <form id="orderForm">
+    <label for="dish">Chọn món:</label>
+    <select id="dish" required>
+      <option value="">-- Chọn món --</option>
+      <option value="Mì cay Samyang">Mì cay Samyang</option>
+      <option value="Mì cay phô mai">Mì cay phô mai</option>
+      <option value="Combo 3 gói">Combo 3 gói</option>
+    </select>
+    <label for="quantity">Số lượng:</label>
+    <input type="number" id="quantity" min="1" value="1" required>
+    <label for="note">Ghi chú:</label>
+    <textarea id="note" placeholder="Ví dụ: ít cay, thêm xúc xích..."></textarea>
+    <button type="submit">Gửi đơn hàng</button>
+  </form>
+  <div id="orderStatus"></div>
+</section>
+
+<section class="reviews" id="reviews">
+  <h2>Đánh giá từ khách hàng</h2>
+  <div class="review">
+    <p>“Mì cay cấp độ 7 đúng là thử thách! Vị cay nồng, thơm ngon, giao hàng siêu nhanh.”</p>
+    <span>⭐⭐⭐⭐⭐ – Minh Anh</span>
+  </div>
+  <form id="reviewForm">
+    <textarea placeholder="Viết đánh giá của bạn..." required></textarea>
+    <select required>
+      <option value="">Chọn số sao</option>
+      <option value="5">⭐⭐⭐⭐⭐</option>
+      <option value="4">⭐⭐⭐⭐</option>
+      <option value="3">⭐⭐⭐</option>
+      <option value="2">⭐⭐</option>
+      <option value="1">⭐</option>
+    </select>
+    <button type="submit">Gửi đánh giá</button>
+  </form>
+</section>
+
+<section class="map" id="map">
+  <h2>Địa chỉ nhà hàng</h2>
+  <p>📍 Mì Cay Seoul – 176 Hàng Giấy, Hoàn Kiếm, Hà Nội</p>
+  <div class="map-container">
+    <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<footer id="contact">
+  <p>Kết nối với chúng tôi:</p>
+  <div class="social-icons">
+    <a href="https://shopee.vn" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopee_logo.svg" alt="Shopee"></a>
+    <
